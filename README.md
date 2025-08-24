@@ -1,1 +1,1 @@
-# EatWellAI-
+# Eat-Well-AI
